@@ -48,7 +48,7 @@ window.addEventListener('hashchange',function(){route();$('#links').classList.re
 route();
 
 var G=[['waiting','Reception and waiting area'],['consultation','Consultation room'],['treatment','Treatment room'],['therapy','Skin and hair therapy room']];
-$('#gal').innerHTML=G.map(function(g){return '<button data-i="images/'+g[0]+'.jpg" aria-label="View '+g[1]+'"><img src="images/'+g[0]+'.jpg" alt="'+g[1]+'" loading="lazy"><span>'+g[1]+'</span></button>'}).join('');
+$('#gal').innerHTML=G.map(function(g){return '<button data-i="'+g[0]+'.jpg" aria-label="View '+g[1]+'"><img src="'+g[0]+'.jpg" alt="'+g[1]+'" loading="lazy"><span>'+g[1]+'</span></button>'}).join('');
 $$('#gal button').forEach(function(b){b.onclick=function(){var d=$('#lb');$('#lbi').src=b.dataset.i;if(d.showModal)d.showModal()}});
 $('#burger').onclick=function(){var l=$('#links'),o=l.classList.toggle('open');this.setAttribute('aria-expanded',o)};
 $('#yr').textContent=new Date().getFullYear();
